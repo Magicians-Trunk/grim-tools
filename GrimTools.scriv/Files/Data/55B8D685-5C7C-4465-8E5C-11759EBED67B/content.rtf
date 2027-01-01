@@ -364,7 +364,7 @@
 \pard\sa280\pardirnatural\partightenfactor0
 
 \f1\b\fs29\fsmilli14700 \cf0 <!$Scr_H::2><!$Scr_Ps::0>
-\f2\b0\fs22 <$Scr_Cs::2>grim-tools/project-git
+\f2\b0\fs22 <$Scr_Cs::2>@magicians/grim-tools/project-git
 \f0\fs26 <!$Scr_Cs::2> runs only in Node, as it runs the git of the computer. Its calls take the disk, and the place of the project: its <$Scr_Cs::2>
 \f2\fs22 .scriv
 \f0\fs26 <!$Scr_Cs::2>, and the <$Scr_Cs::2>
@@ -504,7 +504,7 @@ These functions work on the patch itself, and on the disk:\
 {\listtext	\uc0\u8226 	}<$Scr_Cs::2>
 \f2\fs22 \cf0 commitProject
 \f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::2>, from <$Scr_Cs::2>
-\f2\fs22 \cf0 grim-tools/project-commit
+\f2\fs22 \cf0 @magicians/grim-tools/project-commit
 \f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::2> - commits the files that <$Scr_Cs::2>
 \f2\fs22 \cf0 applyDecided
 \f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::2> changed, and no others. It opens the git repository, so it is for Node only.\
@@ -1064,11 +1064,11 @@ The library also runs the nodes, through the tools that its caller gives:\
 {\listtext	\uc0\u8226 	}<$Scr_Cs::2>
 \f2\fs22 \cf0 machineTools
 \f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::2>, from <$Scr_Cs::2>
-\f2\fs22 \cf0 grim-tools/machine-tools
+\f2\fs22 \cf0 @magicians/grim-tools/machine-tools
 \f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::2> - the tools of the computer, for Node only. It runs each tool by its full path, with the environment of the process and the node's own variables over it. A stop ends the tool and each process that it started. <$Scr_Cs::2>
 \f2\fs22 \cf0 TOOL_WORDS
 \f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::2>, from <$Scr_Cs::2>
-\f2\fs22 \cf0 grim-tools
+\f2\fs22 \cf0 @magicians/grim-tools
 \f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::2>, gives its messages in English.\
 {\listtext	\uc0\u8226 	}<$Scr_Cs::2>
 \f2\fs22 \cf0 toolGate
@@ -1108,7 +1108,7 @@ This example compiles a project in the order of its graph, and prints its text. 
 \f0\fs26 <!$Scr_Cs::2> by name, so install them beside grim-tools:\
 \pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
 
-\f2\fs22 <$Scr_Ps::3>npm install grim-tools scriv-tools @magicians/filesystem\
+\f2\fs22 <$Scr_Ps::3>npm install @magicians/grim-tools scriv-tools @magicians/filesystem\
 \pard\sa280\pardirnatural\partightenfactor0
 
 \f0\fs26 <!$Scr_Ps::3>Then, in an ES module:\
@@ -1116,7 +1116,7 @@ This example compiles a project in the order of its graph, and prints its text. 
 
 \f2\fs22 <$Scr_Ps::3>import \{ disk \} from '@magicians/filesystem/disk';\
 import \{ compileModel, readModel \} from 'scriv-tools';\
-import \{ compiledBy, inGrimSpec, projectPlace, readGrimSpecGraph \} from 'grim-tools';\
+import \{ compiledBy, inGrimSpec, projectPlace, readGrimSpecGraph \} from '@magicians/grim-tools';\
 \
 const \{ scriv, grimspec \} = await projectPlace('Notes.grimspec', disk);\
 const model = inGrimSpec(await readModel(scriv), grimspec);\

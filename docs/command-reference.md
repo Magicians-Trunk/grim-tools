@@ -312,6 +312,8 @@ grim-tools link [--dir FOLDER] [--remove] [--yes] [--replace] [--dry-run] [--jso
 npx grim-tools link --dir "$HOME/bin"
 ```
 
+Run it in the folder where you installed `@magicians/grim-tools` (see [Install grim-tools](getting-started.md#install-grim-tools)).
+
 **See also**
 
 [Run grim-tools by name](getting-started.md#run-grim-tools-by-name)

@@ -5,4 +5,5 @@
 import { tellVersionOf } from '@magicians/command-line/version';
 
 /** Prints the version of this grim-tools, and gives back the exit code. */
-export const tellVersion = () => tellVersionOf('grim-tools', import.meta.dirname);
+export const tellVersion = () =>
+  tellVersionOf('grim-tools', import.meta.dirname, '@magicians/grim-tools');

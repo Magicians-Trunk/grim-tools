@@ -5,14 +5,16 @@
 grim-tools needs Node.js 22 or newer. Install it from npm:
 
 ```
-npm install grim-tools
+npm install @magicians/grim-tools
 ```
 
 To install it with pnpm, use this command:
 
 ```
-pnpm add grim-tools
+pnpm add @magicians/grim-tools
 ```
+
+The package `@magicians/grim-tools` installs the command `grim-tools`. Run `npx grim-tools` in the folder where you installed the package.
 
 To see the list of commands, run `npx grim-tools --help`. To see the options and examples of one command, put `--help` after the command name.
 

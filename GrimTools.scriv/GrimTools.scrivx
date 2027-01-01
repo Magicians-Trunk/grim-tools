@@ -13,7 +13,7 @@
                         <IncludeInCompile>Yes</IncludeInCompile>
                     </MetaData>
                     <Children>
-                        <BinderItem UUID="E048B12F-F464-4C55-B1D8-8F655FB328F3" Type="Text" Created="2026-12-21 04:37:01 -0500" Modified="2026-12-30 08:35:45 -0500">
+                        <BinderItem UUID="E048B12F-F464-4C55-B1D8-8F655FB328F3" Type="Text" Created="2026-12-21 04:37:01 -0500" Modified="2026-12-31 23:53:44 -0500">
                             <Title>grim-tools</Title>
                             <MetaData>
                                 <SectionType>B91E00FF-7E1C-4A93-9598-C25516EE8A07</SectionType>
@@ -33,7 +33,7 @@
                                 <TextSelection>0,0</TextSelection>
                             </TextSettings>
                         </BinderItem>
-                        <BinderItem UUID="94C8CAF3-53AD-4218-900B-0CA7517BC062" Type="Text" Created="2026-12-21 04:37:04 -0500" Modified="2026-12-29 06:01:58 -0500">
+                        <BinderItem UUID="94C8CAF3-53AD-4218-900B-0CA7517BC062" Type="Text" Created="2026-12-21 04:37:04 -0500" Modified="2026-12-31 23:53:43 -0500">
                             <Title>Get started</Title>
                             <MetaData>
                                 <SectionType>B91E00FF-7E1C-4A93-9598-C25516EE8A07</SectionType>
@@ -93,7 +93,7 @@
                                 <TextSelection>0,0</TextSelection>
                             </TextSettings>
                         </BinderItem>
-                        <BinderItem UUID="DECE9368-D78E-497D-BB20-BDAF295B509A" Type="Text" Created="2026-12-21 04:37:08 -0500" Modified="2026-12-29 20:37:07 -0500">
+                        <BinderItem UUID="DECE9368-D78E-497D-BB20-BDAF295B509A" Type="Text" Created="2026-12-21 04:37:08 -0500" Modified="2026-12-31 23:53:43 -0500">
                             <Title>Command reference</Title>
                             <MetaData>
                                 <SectionType>B91E00FF-7E1C-4A93-9598-C25516EE8A07</SectionType>
@@ -131,7 +131,7 @@
                                 </BinderItem>
                             </Children>
                         </BinderItem>
-                        <BinderItem UUID="55B8D685-5C7C-4465-8E5C-11759EBED67B" Type="Text" Created="2026-12-21 05:27:38 -0500" Modified="2026-12-29 20:37:09 -0500">
+                        <BinderItem UUID="55B8D685-5C7C-4465-8E5C-11759EBED67B" Type="Text" Created="2026-12-21 05:27:38 -0500" Modified="2026-12-31 23:53:42 -0500">
                             <Title>The library</Title>
                             <MetaData>
                                 <SectionType>B91E00FF-7E1C-4A93-9598-C25516EE8A07</SectionType>

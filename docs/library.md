@@ -64,7 +64,7 @@ A refusal is a `ConvertError`. Its `kind` names the reason. Where the file syste
 
 ## The git of a project
 
-`grim-tools/project-git` runs only in Node, as it runs the git of the computer. Its calls take the disk, and the place of the project: its `.scriv`, and the `.grimspec` that keeps its files.
+`@magicians/grim-tools/project-git` runs only in Node, as it runs the git of the computer. Its calls take the disk, and the place of the project: its `.scriv`, and the `.grimspec` that keeps its files.
 
 * `planGitSetup` - says where the repository would go, whether the project can move into a new folder, and what git needs first. It writes nothing.
 * `setUpProjectGit` - moves the project where asked, starts the repository, and makes the first commit. `stopped` is why it stopped after the move or the start of the repository, and `place` is where the project is now.
@@ -96,7 +96,7 @@ These functions work on the patch itself, and on the disk:
 
 * `writePatch` and `patchFile` - give the text of a git patch, and the part of a patch for one file.
 * `copyProposal`, `chosenName` and `proposalTimes` - copy a patch from anywhere into `proposals/`, give the name that the copy takes, and give when the file of each proposal was made.
-* `commitProject`, from `grim-tools/project-commit` - commits the files that `applyDecided` changed, and no others. It opens the git repository, so it is for Node only.
+* `commitProject`, from `@magicians/grim-tools/project-commit` - commits the files that `applyDecided` changed, and no others. It opens the git repository, so it is for Node only.
 
 ## The compile graph
 
@@ -212,7 +212,7 @@ The library also runs the nodes, through the tools that its caller gives:
 * `roundTripTime`, `compileRoundTrip` and `compareWithFolder` - check the round trip of an ingest. The first tells when the box Check the round trip checks it, before the save or after it, and gives none where it does not. The second compiles the project to the files of the folder. The third compares those with the folder, by the list of the files that came in. It gives the count of the files that have each byte of the compile, and both texts of each file that differs. It also gives each file whose line endings, byte order mark, or last blank lines or spaces a write changes, which is no difference. It gives the reason in place of the texts for a file that the compile does not write, that the folder no longer holds, or that is not in UTF-8. `whyUnchecked` gives why a check could not run.
 * `postsTakeProject`, `runPlace` and `makeRunFolder` - tell whether a post node that is on names the project, and make a copy of the project and of its formats' scripts in a folder of the `.grimspec`. `postsTakeGrimspec` tells whether one names the `.grimspec`, as a node that runs a format's script does. `takeInScripts` takes the kept scripts into a project's files in memory, which the copy comes from. The `remove` of that folder removes the copy, and calls the `warn` that you give where the folder stays.
 * `previewCopies` and `watchedCopies` - run the tools of a preview on copies. The first plans the copies of the files of the output folder that its nodes name. It also gives the graph that leads to them, and a sentence for each node that can't run there. `isOnCopies` tells whether a node names such a file, or leads to a compiled one there. Give the folder where the tools run with no copies as `runsIn`. `isInOutput` then tells whether that folder is the output folder. `places` are the real places that the tools must not reach, for `keptOffRealPaths`. `lacksOutput` tells whether one can name such a file while no output folder is known. The second runs the tools, and gives a line for each file that they had no copy of, and for each real file that changed.
-* `machineTools`, from `grim-tools/machine-tools` - the tools of the computer, for Node only. It runs each tool by its full path, with the environment of the process and the node's own variables over it. A stop ends the tool and each process that it started. `TOOL_WORDS`, from `grim-tools`, gives its messages in English.
+* `machineTools`, from `@magicians/grim-tools/machine-tools` - the tools of the computer, for Node only. It runs each tool by its full path, with the environment of the process and the node's own variables over it. A stop ends the tool and each process that it started. `TOOL_WORDS`, from `@magicians/grim-tools`, gives its messages in English.
 * `toolGate` - asks a person before the tools of a graph run. The caller gives the graph, whether the tools run around the compile or around the ingest, where the compile saves, the folders that hold the project, the files that git tracks there, a way to ask, and a way to keep the yes. It also gives `committedReader`, which reads what the last commit holds. A yes covers a tool as it is now, and as the last commit holds it, each once the person gave it. `runsCommitted` says that the run takes the tools of the last commit, as an uncompile does. `allowed` tells whether the tools of some nodes may run, and asks where one is new, changed or moved to another stage, or runs in another folder. `guarded` gives the tools of a chain, and checks each run right before its start, with its real command, folder and environment. `ownToolIds` gives the nodes that run a tool, and `toolLines` gives a tool as a question shows it. `scripts` says that the run starts the scripts in place of a step too, so the question lists them. `aroundProject` gives the folders that hold a project, and the files that git tracks there. The file `ALLOWED_TOOLS_FILE` in the data folder of GrimSpec keeps each yes, for GrimSpec and for the command line. `allowedIn` reads the yeses from its JSON, and `withAllowed` puts one in.
 
 `makeProject` runs a Make Project node, and is async. It takes the node's settings, the files that the node takes, the output folder, the project that the compile reads, the file system and the name of the machine. A new project is whole in memory before the function writes any of it. `readings` gives the reading of each place of a file that reads in two ways, by the ID of the place (see [Say how a place in a file reads](https://github.com/Magicians-Trunk/scriv-tools/blob/main/docs/tasks.md#say-how-a-place-in-a-file-reads) in scriv-tools). A place whose two readings conflict stops the run without one. Each file keeps its path under the output folder in the field that the settings name, or in the TargetFile field, so a later run finds its item again. The function gives a `MadeProject`: the exit code, the output artifact, what the run says, and the ID of each reading whose place it found. The exit code is 1 when a change to a file did not come in. The function throws, and writes nothing, on what stops the run. Examples are a node with no Markdown file, a rule whose section type or style the project does not have, a field that it does not have, a project that Scrivener has open, and a project that is the one the compile reads.
@@ -220,7 +220,7 @@ The library also runs the nodes, through the tools that its caller gives:
 This example compiles a project in the order of its graph, and prints its text. It imports scriv-tools and `@magicians/filesystem` by name, so install them beside grim-tools:
 
 ```
-npm install grim-tools scriv-tools @magicians/filesystem
+npm install @magicians/grim-tools scriv-tools @magicians/filesystem
 ```
 
 Then, in an ES module:
@@ -228,7 +228,7 @@ Then, in an ES module:
 ```
 import { disk } from '@magicians/filesystem/disk';
 import { compileModel, readModel } from 'scriv-tools';
-import { compiledBy, inGrimSpec, projectPlace, readGrimSpecGraph } from 'grim-tools';
+import { compiledBy, inGrimSpec, projectPlace, readGrimSpecGraph } from '@magicians/grim-tools';
 
 const { scriv, grimspec } = await projectPlace('Notes.grimspec', disk);
 const model = inGrimSpec(await readModel(scriv), grimspec);

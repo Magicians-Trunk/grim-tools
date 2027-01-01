@@ -18,8 +18,11 @@ The compile graph sets the steps of a compile and their order. grim-tools reads 
 grim-tools needs Node.js 22 or newer. The examples below also use scriv-tools and `@magicians/filesystem`. Install the three from npm:
 
 ```
-npm install grim-tools scriv-tools @magicians/filesystem
+npm install @magicians/grim-tools scriv-tools @magicians/filesystem
 ```
+
+The package `@magicians/grim-tools` installs the command `grim-tools`. Run the commands on this page in the same folder.
+
 
 ## Compile your first project
 
@@ -46,7 +49,7 @@ This program compiles the same project in the order of its graph, and prints its
 ```
 import { disk } from '@magicians/filesystem/disk';
 import { compileModel, readModel } from 'scriv-tools';
-import { compiledBy, inGrimSpec, projectPlace, readGrimSpecGraph } from 'grim-tools';
+import { compiledBy, inGrimSpec, projectPlace, readGrimSpecGraph } from '@magicians/grim-tools';
 
 const { scriv, grimspec } = await projectPlace('Notes.grimspec', disk);
 const model = inGrimSpec(await readModel(scriv), grimspec);
