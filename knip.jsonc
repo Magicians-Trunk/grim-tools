@@ -1,0 +1,20 @@
+{
+  // The sources of the published exports and of the command line, which the public package.json
+  // names in dist. aislop's own knip run reads no outDir, so it can't map them back.
+  // Then the node command of the release script, and the live checks, which no test runs, with the
+  // config that runs them.
+  "entry": [
+    "src/index.ts",
+    "src/cli.ts",
+    "src/run/machine-tools.ts",
+    "src/proposal/project-commit.ts",
+    "src/git/project-git.ts",
+    "scripts/*.ts",
+    "live/*.live.ts",
+    "vitest.live.config.ts",
+  ],
+  "rules": {
+    // In The Trunk, the catalog is the root's. A copy out writes each version in its place.
+    "catalogReferences": "off",
+  },
+}

@@ -1,0 +1,960 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;\f1\fswiss\fcharset0 Helvetica-Bold;\f2\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red0\green0\blue0;}
+{\*\expandedcolortbl;\cssrgb\c0\c0\c0;}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid1\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid1}{\list\listtemplateid2\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid101\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid2}{\list\listtemplateid3\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid201\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid3}{\list\listtemplateid4\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid301\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid4}{\list\listtemplateid5\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid401\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid5}{\list\listtemplateid6\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid501\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid6}{\list\listtemplateid7\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid601\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid7}{\list\listtemplateid8\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid701\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid8}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}{\listoverride\listid2\listoverridecount0\ls2}{\listoverride\listid3\listoverridecount0\ls3}{\listoverride\listid4\listoverridecount0\ls4}{\listoverride\listid5\listoverridecount0\ls5}{\listoverride\listid6\listoverridecount0\ls6}{\listoverride\listid7\listoverridecount0\ls7}{\listoverride\listid8\listoverridecount0\ls8}}
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\sb294\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <$ScrKeepWithNext>
+\f1\b\fs29\fsmilli14700 <$Scr_H::2><$Scr_Ps::4>Compile graph
+\plain \f0\fs26 \
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f1\b\fs29\fsmilli14700 \cf0 <!$Scr_H::2><!$Scr_Ps::4>
+\f0\b0\fs26 The <$Scr_Cs::1>
+\f2\fs22 graph
+\f0\fs26 <!$Scr_Cs::1> commands print and change the compile graph. See {\field{\*\fldinst{HYPERLINK "library.md#the-compile-graph"}}{\fldrslt The compile graph}}. The graph lives in the file that <$Scr_Cs::1>
+\f2\fs22 --graph FILE
+\f0\fs26 <!$Scr_Cs::1> names. Without the option, a command uses the <$Scr_Cs::1>
+\f2\fs22 grimspec.compile-graph.json
+\f0\fs26 <!$Scr_Cs::1> at the top of the project's <$Scr_Cs::1>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::1>. <$Scr_Cs::1>
+\f2\fs22 --grimspec FOLDER
+\f0\fs26 <!$Scr_Cs::1> gives the <$Scr_Cs::1>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::1> beside a <$Scr_Cs::1>
+\f2\fs22 .scriv
+\f0\fs26 <!$Scr_Cs::1> (see {\field{\*\fldinst{HYPERLINK "tasks.md#name-a-project"}}{\fldrslt Name a project}}). A command that changes the graph of a <$Scr_Cs::1>
+\f2\fs22 .scriv
+\f0\fs26 <!$Scr_Cs::1> with no <$Scr_Cs::1>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::1> needs <$Scr_Cs::1>
+\f2\fs22 --graph
+\f0\fs26 <!$Scr_Cs::1>. When the file is not there, the command starts from the graph of the compile settings and format of the project. The compile of a <$Scr_Cs::1>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::1> reads its graph. See {\field{\*\fldinst{HYPERLINK "tasks.md#compile-a-project-by-its-graph"}}{\fldrslt Compile a project by its graph}}.\
+An empty <$Scr_Cs::1>
+\f2\fs22 --graph
+\f0\fs26 <!$Scr_Cs::1> names no file, so it stops a command with exit status 2. So does an empty <$Scr_Cs::1>
+\f2\fs22 TOOL
+\f0\fs26 <!$Scr_Cs::1> or <$Scr_Cs::1>
+\f2\fs22 --folder
+\f0\fs26 <!$Scr_Cs::1> of <$Scr_Cs::1>
+\f2\fs22 graph script
+\f0\fs26 <!$Scr_Cs::1>, <$Scr_Cs::1>
+\f2\fs22 graph add-post
+\f0\fs26 <!$Scr_Cs::1>, <$Scr_Cs::1>
+\f2\fs22 graph add-pre
+\f0\fs26 <!$Scr_Cs::1> and <$Scr_Cs::1>
+\f2\fs22 graph add-ingest
+\f0\fs26 <!$Scr_Cs::1>.\
+Each command that changes the graph checks it first. It stops on a fault, such as a loop or a bypass of a step that always runs, and writes nothing. It sets the graph's <$Scr_Cs::1>
+\f2\fs22 ownOrder
+\f0\fs26 <!$Scr_Cs::1> flag to match the order of the steps. The graph's file has no settings that the project keeps, and a graph that gives some stops the command.\
+A graph has a box for each section type of the project, also one that no document takes, for each layout of the format, and for each style of the format or the project. The box of a style that only the project has changes nothing in the output, since the format writes nothing for it. When the project gained one after the graph was written, the commands add its box, and the next change writes it to the file. A box can also name a style that the format no longer has. When the graph skips such a box, the skip does nothing, and the command warns of it.\
+\pard
+
+\plain \f0\b0\fs26 <$Scr_H::3><$Scr_Ps::0>
+\fs28 grim-tools graph show
+\f1\b \cf0 \
+\pard\sa280\pardirnatural\partightenfactor0
+
+\plain \f0\b0\fs26 <!$Scr_H::3><!$Scr_Ps::0>\cf0 Prints the compile graph as JSON.\
+
+\f1\b Synopsis
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph show PROJECT [--graph FILE] [--grimspec FOLDER] [--format FORMAT] [--file-type TYPE]\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f0\fs26 <!$Scr_Ps::2>
+\f1\b Description
+\f0\b0 \
+The command prints the graph in the file that <$Scr_Cs::1>
+\f2\fs22 --graph
+\f0\fs26 <!$Scr_Cs::1> names, or in the <$Scr_Cs::1>
+\f2\fs22 grimspec.compile-graph.json
+\f0\fs26 <!$Scr_Cs::1> of a <$Scr_Cs::1>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::1>. When there is no such file, it prints the graph of the compile settings and format of the project. It warns on stderr of each fault in the graph.\
+
+\f1\b Options
+\f0\b0 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\pardirnatural\partightenfactor0
+\ls1\ilvl0
+\fs29\fsmilli14700 \cf1 {\listtext	\uc0\u8226 	}<$Scr_Ps::3><$Scr_Cs::1>
+\f2\fs22 \cf0 --graph FILE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the graph's file.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --format FORMAT
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the compile format of the project's graph.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --file-type TYPE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the file type that the format compiles to, as for <$Scr_Cs::1>
+\f2\fs22 \cf0 scriv-tools project compile
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>.\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\fs26 \cf0 <!$Scr_Ps::3>
+\f1\b Exit status
+\f0\b0 \
+2 when the file does not hold valid JSON, and 1 when the JSON is not a compile graph.\
+
+\f1\b Examples
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph show Notes.scriv --graph graph.json\
+\pard
+
+\plain \f0\b0\fs26 <!$Scr_Ps::2><$Scr_H::3><$Scr_Ps::0>
+\fs28 grim-tools graph set
+\f1\b \cf0 \
+\pard\sa280\pardirnatural\partightenfactor0
+
+\plain \f0\b0\fs26 <!$Scr_H::3><!$Scr_Ps::0>\cf0 Checks a changed compile graph, and writes it to the graph's file.\
+
+\f1\b Synopsis
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph set PROJECT CHANGED [--graph FILE] [--grimspec FOLDER] [--dry-run] [--json] [--quiet]\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f0\fs26 <!$Scr_Ps::2>
+\f1\b Description
+\f0\b0 \
+<$Scr_Cs::1>
+\f2\fs22 CHANGED
+\f0\fs26 <!$Scr_Cs::1> is a JSON file with the whole graph, in the form that <$Scr_Cs::1>
+\f2\fs22 graph show
+\f0\fs26 <!$Scr_Cs::1> prints. It gives no settings for the steps that the project keeps. Change those settings with <$Scr_Cs::1>
+\f2\fs22 project choices
+\f0\fs26 <!$Scr_Cs::1> and the <$Scr_Cs::1>
+\f2\fs22 format
+\f0\fs26 <!$Scr_Cs::1> commands.\
+
+\f1\b Exit status
+\f0\b0 \
+2 when the file does not hold valid JSON, or the command line gives no <$Scr_Cs::1>
+\f2\fs22 --graph
+\f0\fs26 <!$Scr_Cs::1> for a <$Scr_Cs::1>
+\f2\fs22 .scriv
+\f0\fs26 <!$Scr_Cs::1> with no <$Scr_Cs::1>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::1>. 1 when the graph has a fault, gives settings that the project keeps, holds more than 2000 nodes, or holds more than 64 groups in one another. 7 when the graph's file is there and is no compile graph, with <$Scr_Cs::1>
+\f2\fs22 --graph
+\f0\fs26 <!$Scr_Cs::1> and without it. The command never replaces such a file. It does replace a compile graph that a merge or an edit broke.\
+
+\f1\b Examples
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph show Notes.scriv --graph graph.json > changed.json\
+grim-tools graph set Notes.scriv changed.json --graph graph.json\
+\pard
+
+\plain \f0\b0\fs26 <!$Scr_Ps::2><$Scr_H::3><$Scr_Ps::0>
+\fs28 grim-tools graph bypass
+\f1\b \cf0 \
+\pard\sa280\pardirnatural\partightenfactor0
+
+\plain \f0\b0\fs26 <!$Scr_H::3><!$Scr_Ps::0>\cf0 Turns off the step of a node, and writes the graph's file. In the Ingest stage, a rule is the only box that turns off.\
+
+\f1\b Synopsis
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph bypass PROJECT NODE [--graph FILE] [--grimspec FOLDER] [--undo] [--format FORMAT] [--file-type TYPE] [--dry-run] [--json] [--quiet]\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f0\fs26 <!$Scr_Ps::2>
+\f1\b Options
+\f0\b0 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\pardirnatural\partightenfactor0
+\ls2\ilvl0
+\fs29\fsmilli14700 \cf1 {\listtext	\uc0\u8226 	}<$Scr_Ps::3><$Scr_Cs::1>
+\f2\fs22 \cf0 --undo
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - turn the step on again.\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\fs26 \cf0 <!$Scr_Ps::3>
+\f1\b Exit status
+\f0\b0 \
+2 when the command line gives no <$Scr_Cs::1>
+\f2\fs22 --graph
+\f0\fs26 <!$Scr_Cs::1> for a <$Scr_Cs::1>
+\f2\fs22 .scriv
+\f0\fs26 <!$Scr_Cs::1> with no <$Scr_Cs::1>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::1>. 3 when no node has the ID. 1 when the graph has a fault, such as a bypass of a step that always runs.\
+
+\f1\b Examples
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph bypass Notes.scriv transformations --graph graph.json\
+\pard
+
+\plain \f0\b0\fs26 <!$Scr_Ps::2><$Scr_H::3><$Scr_Ps::0>
+\fs28 grim-tools graph script
+\f1\b \cf0 \
+\pard\sa280\pardirnatural\partightenfactor0
+
+\plain \f0\b0\fs26 <!$Scr_H::3><!$Scr_Ps::0>\cf0 Puts a script in place of a step, and writes the graph's file.\
+
+\f1\b Synopsis
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph script PROJECT NODE [TOOL] [--graph FILE] [--grimspec FOLDER] [--undo] [--folder FOLDER] [--env NAME=VALUE]... [--shell yes|no] [--format FORMAT] [--file-type TYPE] [--dry-run] [--json] [--quiet] [-- ARGUMENT...]\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f0\fs26 <!$Scr_Ps::2>
+\f1\b Description
+\f0\b0 \
+The script stands in for the step. It reads the step's input as JSON on stdin, and prints the step's output as JSON on stdout. <$Scr_Cs::1>
+\f2\fs22 project compile
+\f0\fs26 <!$Scr_Cs::1> and <$Scr_Cs::1>
+\f2\fs22 project uncompile
+\f0\fs26 <!$Scr_Cs::1> run it. The node keeps the tool's full path, and the arguments after <$Scr_Cs::1>
+\f2\fs22 --
+\f0\fs26 <!$Scr_Cs::1>. A script can stand in for each node that is a step of the compile, such as Your project, Assemble Binder, Styles, Transformations or Write the files. It can't stand in for any other node. See {\field{\*\fldinst{HYPERLINK "library.md#the-compile-graph"}}{\fldrslt The compile graph}}.\
+
+\f1\b Options
+\f0\b0 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\pardirnatural\partightenfactor0
+\ls5\ilvl0
+\fs29\fsmilli14700 \cf1 {\listtext	\uc0\u8226 	}<$Scr_Ps::3><$Scr_Cs::1>
+\f2\fs22 \cf0 --undo
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - take the script out, so the step runs as it is. Give no <$Scr_Cs::1>
+\f2\fs22 \cf0 TOOL
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> with it, and no arguments after <$Scr_Cs::1>
+\f2\fs22 \cf0 --
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --folder FOLDER
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the folder that the script runs in. The node keeps its full path.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --env NAME=VALUE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - an environment variable for the script. Give it once for each variable.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --shell yes|no
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - run the script through <$Scr_Cs::1>
+\f2\fs22 \cf0 /bin/sh -c
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>. The default is no. With yes, the script and its arguments make one command line, so pipes and redirects work. On Windows, a node with yes does not run, since Windows has no <$Scr_Cs::1>
+\f2\fs22 \cf0 /bin/sh
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>.\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\fs26 \cf0 <!$Scr_Ps::3>
+\f1\b Exit status
+\f0\b0 \
+2 when the command line gives neither <$Scr_Cs::1>
+\f2\fs22 TOOL
+\f0\fs26 <!$Scr_Cs::1> nor <$Scr_Cs::1>
+\f2\fs22 --undo
+\f0\fs26 <!$Scr_Cs::1>, or both, or arguments after <$Scr_Cs::1>
+\f2\fs22 --
+\f0\fs26 <!$Scr_Cs::1> with <$Scr_Cs::1>
+\f2\fs22 --undo
+\f0\fs26 <!$Scr_Cs::1>. Also 2 for a node that is no step, or no <$Scr_Cs::1>
+\f2\fs22 --graph
+\f0\fs26 <!$Scr_Cs::1> for a <$Scr_Cs::1>
+\f2\fs22 .scriv
+\f0\fs26 <!$Scr_Cs::1> with no <$Scr_Cs::1>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::1>. 3 when no node has the ID.\
+
+\f1\b Examples
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph script Notes.scriv project ./fill-project.sh --graph graph.json\
+grim-tools graph script Notes.scriv project --graph graph.json --undo\
+\pard
+
+\plain \f0\b0\fs26 <!$Scr_Ps::2><$Scr_H::3><$Scr_Ps::0>
+\fs28 grim-tools graph move
+\f1\b \cf0 \
+\pard\sa280\pardirnatural\partightenfactor0
+
+\plain \f0\b0\fs26 <!$Scr_H::3><!$Scr_Ps::0>\cf0 Moves a node to another place in its chain, and writes the graph's file.\
+
+\f1\b Synopsis
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph move PROJECT NODE [--graph FILE] [--grimspec FOLDER] (--after NODE [--on success|failure|CODE] | --before NODE | --new-chain) [--format FORMAT] [--file-type TYPE] [--dry-run] [--json] [--quiet]\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f0\fs26 <!$Scr_Ps::2>
+\f1\b Description
+\f0\b0 \
+The nodes on each side of the old place join up, as they do after <$Scr_Cs::1>
+\f2\fs22 graph remove
+\f0\fs26 <!$Scr_Cs::1>. Where every tool works, the compile still runs after the move. The steps of Fill in and replace move among themselves. A step of your own moves in its stage, or to the other of Before Compile and After Compile. A step around the ingest moves in its stage, or to the other of Before ingest and After ingest, and can't become a step of the compile. Every other node keeps its place, and Check the round trip stays last.\
+In After Compile, a step moves with the steps after it. So it can't go after one of those. With <$Scr_Cs::1>
+\f2\fs22 --on
+\f0\fs26 <!$Scr_Cs::1>, it goes on a way on from a step, beside any other step there. With <$Scr_Cs::1>
+\f2\fs22 --new-chain
+\f0\fs26 <!$Scr_Cs::1>, it starts a chain. <$Scr_Cs::1>
+\f2\fs22 before-compile
+\f0\fs26 <!$Scr_Cs::1>, <$Scr_Cs::1>
+\f2\fs22 after-compile
+\f0\fs26 <!$Scr_Cs::1>, <$Scr_Cs::1>
+\f2\fs22 before-ingest
+\f0\fs26 <!$Scr_Cs::1> and <$Scr_Cs::1>
+\f2\fs22 after-ingest
+\f0\fs26 <!$Scr_Cs::1>, the IDs of the stages, stand for the end of each stage. The end of <$Scr_Cs::1>
+\f2\fs22 after-ingest
+\f0\fs26 <!$Scr_Cs::1> is before Check the round trip. A move between the stages takes one step, with no steps after it. The command stops on a move that leaves a fault, such as a step that takes the output of one that no longer runs before it.\
+Where the move adds or takes away a way to the compile, the command says so on stderr. With <$Scr_Cs::1>
+\f2\fs22 --json
+\f0\fs26 <!$Scr_Cs::1>, <$Scr_Cs::1>
+\f2\fs22 follows
+\f0\fs26 <!$Scr_Cs::1> lists each of those ways.\
+
+\f1\b Options
+\f0\b0 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\pardirnatural\partightenfactor0
+\ls3\ilvl0
+\fs29\fsmilli14700 \cf1 {\listtext	\uc0\u8226 	}<$Scr_Ps::3><$Scr_Cs::1>
+\f2\fs22 \cf0 --after NODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the ID of the node to put it after.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --on success|failure|CODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - put it on a branch from the node that <$Scr_Cs::1>
+\f2\fs22 \cf0 --after
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> names. <$Scr_Cs::1>
+\f2\fs22 \cf0 CODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> is an exit code from 0 to 255.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --before NODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the ID of the node to put it before.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --new-chain
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - start a chain in After Compile with it.\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\fs26 \cf0 <!$Scr_Ps::3>
+\f1\b Exit status
+\f0\b0 \
+2 when the command line gives none of <$Scr_Cs::1>
+\f2\fs22 --after
+\f0\fs26 <!$Scr_Cs::1>, <$Scr_Cs::1>
+\f2\fs22 --before
+\f0\fs26 <!$Scr_Cs::1> and <$Scr_Cs::1>
+\f2\fs22 --new-chain
+\f0\fs26 <!$Scr_Cs::1>, or more than one, <$Scr_Cs::1>
+\f2\fs22 --on
+\f0\fs26 <!$Scr_Cs::1> without <$Scr_Cs::1>
+\f2\fs22 --after
+\f0\fs26 <!$Scr_Cs::1>, a place that the node can't move to, or no <$Scr_Cs::1>
+\f2\fs22 --graph
+\f0\fs26 <!$Scr_Cs::1> for a <$Scr_Cs::1>
+\f2\fs22 .scriv
+\f0\fs26 <!$Scr_Cs::1> with no <$Scr_Cs::1>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::1>. 3 when no node has an ID.\
+
+\f1\b Examples
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph move Notes.scriv format-replacements --before project-replacements --graph graph.json\
+grim-tools graph add-post Notes.scriv /usr/local/bin/prettier --graph graph.json\
+grim-tools graph add-post Notes.scriv ./report.sh --graph graph.json\
+grim-tools graph move Notes.scriv report.sh --before before-compile --graph graph.json\
+grim-tools graph move Notes.scriv report.sh --after prettier --on failure --graph graph.json\
+\pard
+
+\plain \f0\b0\fs26 <!$Scr_Ps::2><$Scr_H::3><$Scr_Ps::0>
+\fs28 grim-tools graph remove
+\f1\b \cf0 \
+\pard\sa280\pardirnatural\partightenfactor0
+
+\plain \f0\b0\fs26 <!$Scr_H::3><!$Scr_Ps::0>\cf0 Removes a step of your own, with its settings, and writes the graph's file.\
+
+\f1\b Synopsis
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph remove PROJECT NODE [--graph FILE] [--grimspec FOLDER] [--format FORMAT] [--file-type TYPE] [--dry-run] [--json] [--quiet]\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f0\fs26 <!$Scr_Ps::2>
+\f1\b Description
+\f0\b0 \
+Each step after the removed one follows the step before it. A step that followed on a failure or on an exit code keeps that branch. Any other takes the branch of the wire to the removed step. The compile takes no branch. So where the removed step led on to it, the step before leads on to it once it works. A way to the compile after a failure goes with the step. The command says on stderr what each step then follows, and on what, and each way that goes. <$Scr_Cs::1>
+\f2\fs22 --json
+\f0\fs26 <!$Scr_Cs::1> gives the same in <$Scr_Cs::1>
+\f2\fs22 follows
+\f0\fs26 <!$Scr_Cs::1>, with <$Scr_Cs::1>
+\f2\fs22 gone
+\f0\fs26 <!$Scr_Cs::1> on a way that goes. With <$Scr_Cs::1>
+\f2\fs22 --dry-run
+\f0\fs26 <!$Scr_Cs::1>, it says so and writes nothing. A step that waits for a failure can't start a chain, since it would always run. So the command stops where no step comes before the removed one.\
+
+\f1\b Exit status
+\f0\b0 \
+2 when the node is not a step of your own, or another step takes its output. Also 2 when a step waits for its failure or exit code and no step comes before it, or when the command line gives no <$Scr_Cs::1>
+\f2\fs22 --graph
+\f0\fs26 <!$Scr_Cs::1> for a <$Scr_Cs::1>
+\f2\fs22 .scriv
+\f0\fs26 <!$Scr_Cs::1> with no <$Scr_Cs::1>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::1>. 3 when no node has the ID.\
+
+\f1\b Examples
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph remove Notes.scriv report.sh --graph graph.json\
+grim-tools graph remove Notes.scriv prettier --graph graph.json --dry-run\
+grim-tools graph remove Notes.scriv prettier --graph graph.json\
+\pard
+
+\plain \f0\b0\fs26 <!$Scr_Ps::2><$Scr_H::3><$Scr_Ps::0>
+\fs28 grim-tools graph add-make-project
+\f1\b \cf0 \
+\pard\sa280\pardirnatural\partightenfactor0
+
+\plain \f0\b0\fs26 <!$Scr_H::3><!$Scr_Ps::0>\cf0 Adds a Make Project node to After Compile, and prints its ID.\
+
+\f1\b Synopsis
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph add-make-project PROJECT MADE [--graph FILE] [--grimspec FOLDER] [--after NODE [--on success|failure|CODE] | --new-chain] [--input NODE]... [--template FILE] [--when-there ingest|make-again|stop] [--stop-on-failure yes|no] [--format FORMAT] [--file-type TYPE] [--dry-run] [--json] [--quiet]\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f0\fs26 <!$Scr_Ps::2>
+\f1\b Description
+\f0\b0 \
+The node makes the project <$Scr_Cs::1>
+\f2\fs22 MADE
+\f0\fs26 <!$Scr_Cs::1> from the Markdown files that it takes. <$Scr_Cs::1>
+\f2\fs22 MADE
+\f0\fs26 <!$Scr_Cs::1> ends with <$Scr_Cs::1>
+\f2\fs22 .scriv
+\f0\fs26 <!$Scr_Cs::1>, or with <$Scr_Cs::1>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::1> for a project that keeps the style of the files' lists and tables. The node keeps its full path. <$Scr_Cs::1>
+\f2\fs22 graph set
+\f0\fs26 <!$Scr_Cs::1> sets how the files come in. See {\field{\*\fldinst{HYPERLINK "library.md#the-compile-graph"}}{\fldrslt The compile graph}}.\
+
+\f1\b Options
+\f0\b0 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\pardirnatural\partightenfactor0
+\ls7\ilvl0
+\fs29\fsmilli14700 \cf1 {\listtext	\uc0\u8226 	}<$Scr_Ps::3><$Scr_Cs::1>
+\f2\fs22 \cf0 --after NODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the ID of the node to follow. The default is the end of the chain in After Compile. In an empty stage, the node starts the chain.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --on success|failure|CODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - put the node on a branch. <$Scr_Cs::1>
+\f2\fs22 \cf0 CODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> is an exit code from 0 to 255.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --new-chain
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - start a chain with the node, beside the chains that are there.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --input NODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the ID of Write, <$Scr_Cs::1>
+\f2\fs22 \cf0 write
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>, or of a post node that runs before this one, whose Markdown files the node takes. The default is <$Scr_Cs::1>
+\f2\fs22 \cf0 write
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>. Give it once for each node.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --template FILE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the project template that a new project starts from, with <$Scr_Cs::1>
+\f2\fs22 \cf0 .scrivtemplate
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> at its end. The node keeps its full path.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --when-there ingest|make-again|stop
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - what to do when the project is there. The default is ingest.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --stop-on-failure yes|no
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - stop the chain on a failure. The default is yes.\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\fs26 \cf0 <!$Scr_Ps::3>
+\f1\b Exit status
+\f0\b0 \
+2 when a path ends with anything else, when <$Scr_Cs::1>
+\f2\fs22 --on
+\f0\fs26 <!$Scr_Cs::1> comes without <$Scr_Cs::1>
+\f2\fs22 --after
+\f0\fs26 <!$Scr_Cs::1>, or when After Compile ends at more than one node and the command line gives no place. Also 2 when it gives no <$Scr_Cs::1>
+\f2\fs22 --graph
+\f0\fs26 <!$Scr_Cs::1> for a <$Scr_Cs::1>
+\f2\fs22 .scriv
+\f0\fs26 <!$Scr_Cs::1> with no <$Scr_Cs::1>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::1>. 3 when no node has the ID of <$Scr_Cs::1>
+\f2\fs22 --after
+\f0\fs26 <!$Scr_Cs::1>. 1 when <$Scr_Cs::1>
+\f2\fs22 --input
+\f0\fs26 <!$Scr_Cs::1> names no node that runs before this one and makes files.\
+
+\f1\b Examples
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph add-make-project Notes.scriv ./Made.scriv --graph graph.json\
+grim-tools graph add-post Notes.scriv ./tidy.sh --graph graph.json\
+grim-tools graph add-make-project Notes.scriv ./Made.scriv --after tidy.sh --on success --when-there stop --graph graph.json\
+\pard
+
+\plain \f0\b0\fs26 <!$Scr_Ps::2><$Scr_H::3><$Scr_Ps::0>
+\fs28 grim-tools graph add-post
+\f1\b \cf0 \
+\pard\sa280\pardirnatural\partightenfactor0
+
+\plain \f0\b0\fs26 <!$Scr_H::3><!$Scr_Ps::0>\cf0 Adds a post node, and writes the graph's file.\
+
+\f1\b Synopsis
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph add-post PROJECT TOOL [--graph FILE] [--grimspec FOLDER] [--after NODE [--on success|failure|CODE] | --new-chain] [--folder FOLDER] [--env NAME=VALUE]... [--shell yes|no] [--run-for each-file|all-files] [--stop-on-failure yes|no] [--input-file PATH]... [--input NODE [--pattern PATTERN]]... [--input-script SCRIPT]... [--output-artifact FILE | --output PATH...] [--format FORMAT] [--file-type TYPE] [--dry-run] [--json] [--quiet] [-- ARGUMENT...]\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f0\fs26 <!$Scr_Ps::2>
+\f1\b Description
+\f0\b0 \
+A post node runs a script in After Compile, on the files it takes, if any. <$Scr_Cs::1>
+\f2\fs22 project compile
+\f0\fs26 <!$Scr_Cs::1> and <$Scr_Cs::1>
+\f2\fs22 project uncompile
+\f0\fs26 <!$Scr_Cs::1> run it. The node keeps the tool's full path, and the arguments after <$Scr_Cs::1>
+\f2\fs22 --
+\f0\fs26 <!$Scr_Cs::1>. Its ID is the tool's file name, with a number after it when another node has that ID. The command prints the ID on stdout, and the graph's file on stderr.\
+The arguments take five placeholders. <$Scr_Cs::1>
+\f2\fs22 <$inputfile>
+\f0\fs26 <!$Scr_Cs::1> is the full path of a file that the node takes. When the arguments leave it out, it goes at the end. A node that takes no files runs once, and each argument that holds it drops out. <$Scr_Cs::1>
+\f2\fs22 <$outputname>
+\f0\fs26 <!$Scr_Cs::1> is the path and name that the compile saves to, without its extension. <$Scr_Cs::1>
+\f2\fs22 <$outputfolder>
+\f0\fs26 <!$Scr_Cs::1> is the output folder. <$Scr_Cs::1>
+\f2\fs22 <$projectpath>
+\f0\fs26 <!$Scr_Cs::1> is the full path of the project's <$Scr_Cs::1>
+\f2\fs22 .scriv
+\f0\fs26 <!$Scr_Cs::1>, or of its copy where the run works on one. <$Scr_Cs::1>
+\f2\fs22 <$grimspecfolder>
+\f0\fs26 <!$Scr_Cs::1> is the full path of the project's <$Scr_Cs::1>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::1>. Where the run works on copies, it is a folder with a copy of the <$Scr_Cs::1>
+\f2\fs22 scripts/
+\f0\fs26 <!$Scr_Cs::1> folder alone, as that run holds it. The preview of GrimSpec gives copies. Any other placeholder stays as it is written.\
+Without <$Scr_Cs::1>
+\f2\fs22 --on
+\f0\fs26 <!$Scr_Cs::1>, the node goes into the chain after the node that <$Scr_Cs::1>
+\f2\fs22 --after
+\f0\fs26 <!$Scr_Cs::1> names. With <$Scr_Cs::1>
+\f2\fs22 --on
+\f0\fs26 <!$Scr_Cs::1>, it goes on a branch from that post node, and runs only when the tool ends that way.\
+Where the tool is a shell itself, such as <$Scr_Cs::1>
+\f2\fs22 /bin/sh
+\f0\fs26 <!$Scr_Cs::1>, its script is your own text. Take the name of a file as <$Scr_Cs::1>
+\f2\fs22 "$1"
+\f0\fs26 <!$Scr_Cs::1> there, and give <$Scr_Cs::1>
+\f2\fs22 <$inputfile>
+\f0\fs26 <!$Scr_Cs::1> after the script, as the last example does. A placeholder in the script puts the name into the text that the shell runs.\
+A node with no inputs takes no files, so a chain can just run scripts one after another. Each input gives files, in the order of the command line. <$Scr_Cs::1>
+\f2\fs22 --input-file
+\f0\fs26 <!$Scr_Cs::1> sets a file by hand. <$Scr_Cs::1>
+\f2\fs22 --input
+\f0\fs26 <!$Scr_Cs::1> takes the output artifact of Write, or of a post node or a Make Project node that runs before this one. <$Scr_Cs::1>
+\f2\fs22 --input-script
+\f0\fs26 <!$Scr_Cs::1> takes the artifact that a script prints. So one tool's output feeds the next. The node's own artifact comes from the file that <$Scr_Cs::1>
+\f2\fs22 --output-artifact
+\f0\fs26 <!$Scr_Cs::1> names, or else from the files that <$Scr_Cs::1>
+\f2\fs22 --output
+\f0\fs26 <!$Scr_Cs::1> sets by hand. See {\field{\*\fldinst{HYPERLINK "library.md#the-compile-graph"}}{\fldrslt The compile graph}}.\
+
+\f1\b Options
+\f0\b0 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\pardirnatural\partightenfactor0
+\ls4\ilvl0
+\fs29\fsmilli14700 \cf1 {\listtext	\uc0\u8226 	}<$Scr_Ps::3><$Scr_Cs::1>
+\f2\fs22 \cf0 --after NODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the ID of the node to follow. The default is the end of the chain in After Compile. In an empty stage, the node starts the chain.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --on success|failure|CODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - put the node on a branch. <$Scr_Cs::1>
+\f2\fs22 \cf0 CODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> is an exit code from 0 to 255.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --new-chain
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - start a chain with the node, beside the chains that are there.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --folder FOLDER
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the folder that the tool runs in. The node keeps its full path.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --env NAME=VALUE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - an environment variable for the tool. Give it once for each variable.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --shell yes|no
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - run the tool through <$Scr_Cs::1>
+\f2\fs22 \cf0 /bin/sh -c
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>. The default is no. With yes, the tool's path and its arguments, joined by spaces, make one command line, so pipes and redirects work. Each placeholder fills in as one quoted word, and the shell takes its value beside the command line. So no file name is ever a part of what the shell runs. Write a placeholder outside quotes, and not after <$Scr_Cs::1>
+\f2\fs22 \cf0 <<
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> or <$Scr_Cs::1>
+\f2\fs22 \cf0 eval
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>. The command stops on one that is in them. On Windows, a node with yes does not run, since Windows has no <$Scr_Cs::1>
+\f2\fs22 \cf0 /bin/sh
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>. No node runs through <$Scr_Cs::1>
+\f2\fs22 \cf0 cmd.exe
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>, which can read the name of a file as a command.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --run-for each-file|all-files
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - how the tool runs when the compile writes several files. With <$Scr_Cs::1>
+\f2\fs22 \cf0 each-file
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>, the default, it runs once for each file, and <$Scr_Cs::1>
+\f2\fs22 \cf0 <$inputfile>
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> is that file. With <$Scr_Cs::1>
+\f2\fs22 \cf0 all-files
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>, it runs once, and each argument that holds <$Scr_Cs::1>
+\f2\fs22 \cf0 <$inputfile>
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> comes once for each file.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --stop-on-failure yes|no
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - stop the chain on a failure. The default is yes. After a failure, only the post nodes on a branch for it run.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --input-file PATH
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - a file that the tool takes, set by hand: a path or a name pattern under the output folder. <$Scr_Cs::1>
+\f2\fs22 \cf0 <$outputname>
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> in it is the path and name that the compile saves to, without its extension. Give it once for each file.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --input NODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the ID of Write, <$Scr_Cs::1>
+\f2\fs22 \cf0 write
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>, or of a node of After Compile that runs before this one, whose output files the tool takes. Give it once for each node.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --pattern PATTERN
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - after an <$Scr_Cs::1>
+\f2\fs22 \cf0 --input
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>, take only the files of that node's output whose path under the output folder matches this name pattern, such as <$Scr_Cs::1>
+\f2\fs22 \cf0 docs/*.md
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>. A pattern has 4096 characters or fewer. A command stops, and names the node, at a pattern that takes too many steps to match a file.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --input-script SCRIPT
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - a script that prints an output artifact, whose files the tool takes. The node keeps its full path. Give it once for each script.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --output-artifact FILE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the file under the output folder that the tool writes its output artifact to. <$Scr_Cs::1>
+\f2\fs22 \cf0 <$outputname>
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> in it is the path and name that the compile saves to, without its extension.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --output PATH
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - a file that the tool makes, set by hand in place of an output artifact: a path or a name pattern under the output folder. <$Scr_Cs::1>
+\f2\fs22 \cf0 <$outputname>
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> stands for the same as in <$Scr_Cs::1>
+\f2\fs22 \cf0 --input-file
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>. Give it once for each file.\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\fs26 \cf0 <!$Scr_Ps::3>
+\f1\b Exit status
+\f0\b0 \
+2 when After Compile ends at more than one node and the command line gives neither <$Scr_Cs::1>
+\f2\fs22 --after
+\f0\fs26 <!$Scr_Cs::1> nor <$Scr_Cs::1>
+\f2\fs22 --new-chain
+\f0\fs26 <!$Scr_Cs::1>, or when it gives no <$Scr_Cs::1>
+\f2\fs22 --graph
+\f0\fs26 <!$Scr_Cs::1> for a <$Scr_Cs::1>
+\f2\fs22 .scriv
+\f0\fs26 <!$Scr_Cs::1> with no <$Scr_Cs::1>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::1>. Also 2 when <$Scr_Cs::1>
+\f2\fs22 --pattern
+\f0\fs26 <!$Scr_Cs::1> comes other than once after an <$Scr_Cs::1>
+\f2\fs22 --input
+\f0\fs26 <!$Scr_Cs::1>, or the command line gives both <$Scr_Cs::1>
+\f2\fs22 --output-artifact
+\f0\fs26 <!$Scr_Cs::1> and <$Scr_Cs::1>
+\f2\fs22 --output
+\f0\fs26 <!$Scr_Cs::1>. Also 2 when <$Scr_Cs::1>
+\f2\fs22 --on
+\f0\fs26 <!$Scr_Cs::1> comes without <$Scr_Cs::1>
+\f2\fs22 --after
+\f0\fs26 <!$Scr_Cs::1>, or gives other than success, failure or an exit code from 0 to 255. 3 when no node has the ID of <$Scr_Cs::1>
+\f2\fs22 --after
+\f0\fs26 <!$Scr_Cs::1>. 1 when the node is not in After Compile. Also 1 when <$Scr_Cs::1>
+\f2\fs22 --input
+\f0\fs26 <!$Scr_Cs::1> names neither Write nor a node of After Compile that runs before this one, or a post node that makes no artifact. Also 1 when a pattern matches none of the files that its node makes, where those are known.\
+
+\f1\b Examples
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph add-post Notes.scriv /usr/local/bin/prettier --graph graph.json -- --write .\
+grim-tools graph add-post Notes.scriv ./report.sh --after prettier --on failure --graph graph.json\
+grim-tools graph add-post Notes.scriv /usr/local/bin/pandoc --run-for all-files --graph graph.json -- -o '<$outputname>.pdf' '<$inputfile>'\
+grim-tools graph add-post Notes.scriv ./doprocessing.sh --input write --output-artifact processing.json --graph graph.json\
+grim-tools graph add-post Notes.scriv /usr/local/bin/pandoc --input doprocessing.sh --pattern '*.md' --run-for all-files --output '<$outputname>.pdf' --graph graph.json -- -o '<$outputname>.pdf'\
+grim-tools graph add-post Notes.scriv /bin/sh --input write --graph graph.json -- -c 'wc -w "$1" >> words.txt' sh '<$inputfile>'\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f0\fs26 <!$Scr_Ps::2>
+\f1\b See also
+\f0\b0 \
+{\field{\*\fldinst{HYPERLINK "tasks.md#change-the-compile-graph"}}{\fldrslt Change the compile graph}}\
+\pard
+
+\plain \f0\b0\fs26 <$Scr_H::3><$Scr_Ps::0>
+\fs28 grim-tools graph add-pre
+\f1\b \cf0 \
+\pard\sa280\pardirnatural\partightenfactor0
+
+\plain \f0\b0\fs26 <!$Scr_H::3><!$Scr_Ps::0>\cf0 Adds a pre-process node, and writes the graph's file.\
+
+\f1\b Synopsis
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph add-pre PROJECT TOOL [--graph FILE] [--grimspec FOLDER] [--before NODE | --after NODE [--on success|failure|CODE]] [--folder FOLDER] [--env NAME=VALUE]... [--shell yes|no] [--run-for each-file|all-files] [--stop-on-failure yes|no] [--input-file PATH]... [--input NODE [--pattern PATTERN]]... [--input-script SCRIPT]... [--output-artifact FILE | --output PATH...] [--format FORMAT] [--file-type TYPE] [--dry-run] [--json] [--quiet] [-- ARGUMENT...]\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f0\fs26 <!$Scr_Ps::2>
+\f1\b Description
+\f0\b0 \
+A pre-process node runs a script in Before Compile, on the files it takes, if any. The script can change the project, and the compile reads the project after the pre-process nodes finish. <$Scr_Cs::1>
+\f2\fs22 project compile
+\f0\fs26 <!$Scr_Cs::1> and <$Scr_Cs::1>
+\f2\fs22 project uncompile
+\f0\fs26 <!$Scr_Cs::1> run it. The node keeps the tool's full path, and the arguments after <$Scr_Cs::1>
+\f2\fs22 --
+\f0\fs26 <!$Scr_Cs::1>. Its ID is the tool's file name, with a number after it when another node has that ID. The command prints the ID on stdout, and the graph's file on stderr.\
+A pre-process node takes the settings of a post node, and its arguments take the same placeholders. See {\field{\*\fldinst{HYPERLINK "#grim-tools-graph-add-post"}}{\fldrslt grim-tools graph add-post}}. Pre-process nodes chain one after another, and lead to the end of Before Compile. With <$Scr_Cs::1>
+\f2\fs22 --on
+\f0\fs26 <!$Scr_Cs::1>, the node goes on a branch from the pre-process node that <$Scr_Cs::1>
+\f2\fs22 --after
+\f0\fs26 <!$Scr_Cs::1> names, and runs only when that tool ends that way. The branch then leads on to the end of Before Compile. Without <$Scr_Cs::1>
+\f2\fs22 --before
+\f0\fs26 <!$Scr_Cs::1> or <$Scr_Cs::1>
+\f2\fs22 --after
+\f0\fs26 <!$Scr_Cs::1>, the node goes at the end of the chain. <$Scr_Cs::1>
+\f2\fs22 --input
+\f0\fs26 <!$Scr_Cs::1> takes the output artifact of a pre-process node that runs before this one.\
+
+\f1\b Options
+\f0\b0 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\pardirnatural\partightenfactor0
+\ls6\ilvl0
+\fs29\fsmilli14700 \cf1 {\listtext	\uc0\u8226 	}<$Scr_Ps::3><$Scr_Cs::1>
+\f2\fs22 \cf0 --before NODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the ID of the pre-process node that the node goes before. <$Scr_Cs::1>
+\f2\fs22 \cf0 before-compile
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>, the default, stands for the end of the stage.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --after NODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the ID of a pre-process node that the node goes after.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --on success|failure|CODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - put the node on a branch. <$Scr_Cs::1>
+\f2\fs22 \cf0 CODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> is an exit code from 0 to 255.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --folder FOLDER
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the folder that the tool runs in. The node keeps its full path.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --env NAME=VALUE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - an environment variable for the tool. Give it once for each variable.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --shell yes|no
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - run the tool through <$Scr_Cs::1>
+\f2\fs22 \cf0 /bin/sh -c
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>. The default is no. Placeholders go outside quotes, as for <$Scr_Cs::1>
+\f2\fs22 \cf0 graph add-post
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>. On Windows, a node with yes does not run, since Windows has no <$Scr_Cs::1>
+\f2\fs22 \cf0 /bin/sh
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --run-for each-file|all-files
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - how the tool runs when the node takes several files. The default is <$Scr_Cs::1>
+\f2\fs22 \cf0 each-file
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --stop-on-failure yes|no
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - stop the chain on a failure. The default is yes. After a failure, only the pre-process nodes on a branch for it run. With none, the compile does not run.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --input-file PATH
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - a file that the tool takes, set by hand: a path or a name pattern under the output folder. Give it once for each file.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --input NODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the ID of a pre-process node that runs before this one, whose output files the tool takes. Give it once for each node.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --pattern PATTERN
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - after an <$Scr_Cs::1>
+\f2\fs22 \cf0 --input
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>, take only the files of that node's output whose path under the output folder matches this name pattern.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --input-script SCRIPT
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - a script that prints an output artifact, whose files the tool takes. Give it once for each script.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --output-artifact FILE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the file under the output folder that the tool writes its output artifact to.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --output PATH
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - a file that the tool makes, set by hand in place of an output artifact. Give it once for each file.\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\fs26 \cf0 <!$Scr_Ps::3>
+\f1\b Exit status
+\f0\b0 \
+2 when the command line gives both <$Scr_Cs::1>
+\f2\fs22 --before
+\f0\fs26 <!$Scr_Cs::1> and <$Scr_Cs::1>
+\f2\fs22 --after
+\f0\fs26 <!$Scr_Cs::1>, or no <$Scr_Cs::1>
+\f2\fs22 --graph
+\f0\fs26 <!$Scr_Cs::1> for a <$Scr_Cs::1>
+\f2\fs22 .scriv
+\f0\fs26 <!$Scr_Cs::1> with no <$Scr_Cs::1>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::1>. Also 2 when <$Scr_Cs::1>
+\f2\fs22 --pattern
+\f0\fs26 <!$Scr_Cs::1> comes other than once after an <$Scr_Cs::1>
+\f2\fs22 --input
+\f0\fs26 <!$Scr_Cs::1>, or the command line gives both <$Scr_Cs::1>
+\f2\fs22 --output-artifact
+\f0\fs26 <!$Scr_Cs::1> and <$Scr_Cs::1>
+\f2\fs22 --output
+\f0\fs26 <!$Scr_Cs::1>. Also 2 when <$Scr_Cs::1>
+\f2\fs22 --on
+\f0\fs26 <!$Scr_Cs::1> comes without <$Scr_Cs::1>
+\f2\fs22 --after
+\f0\fs26 <!$Scr_Cs::1>, or gives other than success, failure or an exit code from 0 to 255. 3 when no node has the ID of <$Scr_Cs::1>
+\f2\fs22 --before
+\f0\fs26 <!$Scr_Cs::1> or <$Scr_Cs::1>
+\f2\fs22 --after
+\f0\fs26 <!$Scr_Cs::1>. 1 when the node is not in Before Compile. Also 1 when <$Scr_Cs::1>
+\f2\fs22 --input
+\f0\fs26 <!$Scr_Cs::1> names no pre-process node that runs before this one, or one that makes no artifact. Also 1 when a pattern matches none of the files that its node makes, where those are known.\
+
+\f1\b Examples
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph add-pre Notes.scriv ./fill-project.sh --graph graph.json\
+grim-tools graph add-pre Notes.scriv ./fetch-notes.sh --before fill-project.sh --output-artifact fetched.json --graph graph.json\
+grim-tools graph add-pre Notes.scriv ./tidy.sh --after fetch-notes.sh --input fetch-notes.sh --pattern '*.md' --graph graph.json\
+grim-tools graph add-pre Notes.scriv ./report.sh --after fetch-notes.sh --on failure --graph graph.json\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f0\fs26 <!$Scr_Ps::2>
+\f1\b See also
+\f0\b0 \
+{\field{\*\fldinst{HYPERLINK "tasks.md#change-the-compile-graph"}}{\fldrslt Change the compile graph}}\
+\pard
+
+\plain \f0\b0\fs26 <$Scr_H::3><$Scr_Ps::0>
+\fs28 grim-tools graph add-ingest
+\f1\b \cf0 \
+\pard\sa280\pardirnatural\partightenfactor0
+
+\plain \f0\b0\fs26 <!$Scr_H::3><!$Scr_Ps::0>\cf0 Adds a step around the ingest, and writes the graph's file.\
+
+\f1\b Synopsis
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph add-ingest PROJECT TOOL [--graph FILE] [--grimspec FOLDER] [--before NODE | --after NODE] [--folder FOLDER] [--env NAME=VALUE]... [--shell yes|no] [--stop-on-failure yes|no] [--format FORMAT] [--file-type TYPE] [--dry-run] [--json] [--quiet] [-- ARGUMENT...]\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f0\fs26 <!$Scr_Ps::2>
+\f1\b Description
+\f0\b0 \
+The step runs a tool in Before ingest or After ingest, on the project and the folder themselves. <$Scr_Cs::1>
+\f2\fs22 item ingest
+\f0\fs26 <!$Scr_Cs::1> runs it. The step keeps the tool's full path, and the arguments after <$Scr_Cs::1>
+\f2\fs22 --
+\f0\fs26 <!$Scr_Cs::1>. Its ID is the tool's file name, with a number after it when another node has that ID. The command prints the ID on stdout, and the graph's file on stderr.\
+In the arguments, <$Scr_Cs::1>
+\f2\fs22 <$outputfolder>
+\f0\fs26 <!$Scr_Cs::1> is the folder that the ingest reads, <$Scr_Cs::1>
+\f2\fs22 <$projectpath>
+\f0\fs26 <!$Scr_Cs::1> is the full path of the <$Scr_Cs::1>
+\f2\fs22 .scriv
+\f0\fs26 <!$Scr_Cs::1>, and <$Scr_Cs::1>
+\f2\fs22 <$grimspecfolder>
+\f0\fs26 <!$Scr_Cs::1> is the full path of the <$Scr_Cs::1>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::1>. The step takes no files of the compile and names no outputs. Without <$Scr_Cs::1>
+\f2\fs22 --before
+\f0\fs26 <!$Scr_Cs::1> or <$Scr_Cs::1>
+\f2\fs22 --after
+\f0\fs26 <!$Scr_Cs::1>, it goes at the end of Before ingest.\
+
+\f1\b Options
+\f0\b0 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\pardirnatural\partightenfactor0
+\ls8\ilvl0
+\fs29\fsmilli14700 \cf1 {\listtext	\uc0\u8226 	}<$Scr_Ps::3><$Scr_Cs::1>
+\f2\fs22 \cf0 --before NODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the ID of the step of Before ingest or After ingest that the new one goes before. <$Scr_Cs::1>
+\f2\fs22 \cf0 before-ingest
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>, the default, stands for the end of that stage. <$Scr_Cs::1>
+\f2\fs22 \cf0 after-ingest
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> stands for the end of the other, which is before Check the round trip.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --after NODE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the ID of a step of Before ingest or After ingest that the new one goes after.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --folder FOLDER
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - the folder that the tool runs in. The default is the folder that the ingest reads. The step keeps the full path.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --env NAME=VALUE
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - an environment variable for the tool. Give it once for each variable.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --shell yes|no
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - run the tool through <$Scr_Cs::1>
+\f2\fs22 \cf0 /bin/sh -c
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>. The default is no. Placeholders go outside quotes, as for <$Scr_Cs::1>
+\f2\fs22 \cf0 graph add-post
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>. On Windows, a node with yes does not run, since Windows has no <$Scr_Cs::1>
+\f2\fs22 \cf0 /bin/sh
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>.\
+{\listtext	\uc0\u8226 	}<$Scr_Cs::1>
+\f2\fs22 \cf0 --stop-on-failure yes|no
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> - stop the chain on a failure. The default is yes. A step that stops before the ingest takes nothing in.\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\fs26 \cf0 <!$Scr_Ps::3>
+\f1\b Exit status
+\f0\b0 \
+2 when the command line gives both <$Scr_Cs::1>
+\f2\fs22 --before
+\f0\fs26 <!$Scr_Cs::1> and <$Scr_Cs::1>
+\f2\fs22 --after
+\f0\fs26 <!$Scr_Cs::1>, a place that is not around the ingest, a place after Check the round trip, or no <$Scr_Cs::1>
+\f2\fs22 --graph
+\f0\fs26 <!$Scr_Cs::1> for a <$Scr_Cs::1>
+\f2\fs22 .scriv
+\f0\fs26 <!$Scr_Cs::1> with no <$Scr_Cs::1>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::1>. 3 when no node has the ID of <$Scr_Cs::1>
+\f2\fs22 --before
+\f0\fs26 <!$Scr_Cs::1> or <$Scr_Cs::1>
+\f2\fs22 --after
+\f0\fs26 <!$Scr_Cs::1>.\
+
+\f1\b Examples
+\f0\b0 \
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::2>grim-tools graph add-ingest Notes.grimspec ./fetch-docs.sh\
+grim-tools graph add-ingest Notes.grimspec ./tag-new-items.sh --before after-ingest -- '<$projectpath>'\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f0\fs26 <!$Scr_Ps::2>
+\f1\b See also
+\f0\b0 \
+{\field{\*\fldinst{HYPERLINK "tasks.md#change-the-compile-graph"}}{\fldrslt Change the compile graph}}}

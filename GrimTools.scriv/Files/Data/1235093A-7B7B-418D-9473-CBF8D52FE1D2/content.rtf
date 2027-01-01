@@ -1,0 +1,72 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;\f1\fswiss\fcharset0 Helvetica-Bold;\f2\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red0\green0\blue0;}
+{\*\expandedcolortbl;\cssrgb\c0\c0\c0;}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid1\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid1}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}}
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\sb294\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <$ScrKeepWithNext>
+\f1\b\fs36 <$Scr_H::1><$Scr_Ps::2>Concepts
+\fs29\fsmilli14700 \
+\pard\sa280\pardirnatural\partightenfactor0
+
+\fs36 <!$Scr_H::1><!$Scr_Ps::2>
+\f0\b0\fs26 This guide uses these terms:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\pardirnatural\partightenfactor0
+\ls1\ilvl0
+\fs29\fsmilli14700 \cf1 {\listtext	\uc0\u8226 	}<$Scr_Ps::0>Scrivener project - a <$Scr_Cs::1>
+\f2\fs22 \cf0 .scriv
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> folder. It holds the text of a project, in Scrivener's own format.\
+{\listtext	\uc0\u8226 	}GrimSpec project - a <$Scr_Cs::1>
+\f2\fs22 \cf0 .grimspec
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> folder. It keeps GrimSpec's own files for a Scrivener project: a <$Scr_Cs::1>
+\f2\fs22 \cf0 grimspec.<feature>.json
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> for each feature, a <$Scr_Cs::1>
+\f2\fs22 \cf0 proposals/
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> folder, and a <$Scr_Cs::1>
+\f2\fs22 \cf0 scripts/
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> folder for the scripts of its compile formats. The <$Scr_Cs::1>
+\f2\fs22 \cf0 .scriv
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> is at its top, or beside it. See {\field{\*\fldinst{HYPERLINK "tasks.md#name-a-project"}}{\fldrslt Name a project}}.\
+{\listtext	\uc0\u8226 	}Tracked project - a <$Scr_Cs::1>
+\f2\fs22 \cf0 .scriv
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> beside a <$Scr_Cs::1>
+\f2\fs22 \cf0 .grimspec
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> that lists it in its <$Scr_Cs::1>
+\f2\fs22 \cf0 grimspec.scriv.json
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>. The <$Scr_Cs::1>
+\f2\fs22 \cf0 .scriv
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> holds nothing of GrimSpec's.\
+{\listtext	\uc0\u8226 	}Proposal - a git patch of changes to a project, for a person to review in GrimSpec.\
+{\listtext	\uc0\u8226 	}Busy project - a project that another program of yours writes now. A command waits 10 seconds for it. Then it stops and writes nothing. See {\field{\*\fldinst{HYPERLINK "https://github.com/Magicians-Trunk/scriv-tools/blob/main/docs/concepts.md#saves-and-scrivener"}}{\fldrslt Saves and Scrivener}} in scriv-tools.\
+{\listtext	\uc0\u8226 	}Compile graph - the steps of the compile as nodes, and the wires between them, in one JSON document. See {\field{\*\fldinst{HYPERLINK "library.md#the-compile-graph"}}{\fldrslt The compile graph}}.\
+{\listtext	\uc0\u8226 	}Stage - one part of the compile graph, such as Before Compile, Sections or Settings. The stages run in one order, which never changes.\
+{\listtext	\uc0\u8226 	}Box - one step of a stage, or one list of rows, with its settings.\
+{\listtext	\uc0\u8226 	}Frame - a node that holds others: a stage, or a part of one, such as Fill in and replace.\
+{\listtext	\uc0\u8226 	}Node - a box, a frame, or a group of steps that you make. It has a type, and a bypass flag that turns it off.\
+{\listtext	\uc0\u8226 	}Ingest script - a step of your own in Before ingest or After ingest, the stages before and after the Ingest stage. It runs a tool. <$Scr_Cs::1>
+\f2\fs22 \cf0 item ingest
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> runs it. See {\field{\*\fldinst{HYPERLINK "tasks.md#take-in-markdown-files-by-the-rules-of-the-graph"}}{\fldrslt Take in Markdown files by the rules of the graph}}.\
+{\listtext	\uc0\u8226 	}Ingest stage - the stage of the Ingest tab that holds the ingest's own steps, from Markdown folder to the project. Its boxes keep the ingest's settings: the folder of Markdown files, the rules that classify them, and more (see {\field{\*\fldinst{HYPERLINK "https://github.com/Magicians-Trunk/scriv-tools/blob/main/docs/library.md#the-compile-rules"}}{\fldrslt The compile rules}} in scriv-tools). It is no part of the compile.\
+{\listtext	\uc0\u8226 	}Post node - a node of the After Compile stage, which runs a script on the files it takes, if any. <$Scr_Cs::1>
+\f2\fs22 \cf0 project compile
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> and <$Scr_Cs::1>
+\f2\fs22 \cf0 project uncompile
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> run it. See {\field{\*\fldinst{HYPERLINK "library.md#the-compile-graph"}}{\fldrslt The compile graph}}.\
+{\listtext	\uc0\u8226 	}Make Project node - a node of the After Compile stage, which makes a Scrivener project from the Markdown files of Write or of a post node. The files come in as an ingest takes them, by rules of the node's own. See {\field{\*\fldinst{HYPERLINK "library.md#the-compile-graph"}}{\fldrslt The compile graph}}.\
+{\listtext	\uc0\u8226 	}Pre-process node - a node of the Before Compile stage, which runs a script on the files it takes, if any. The script can change the project. Pre-process nodes are in a chain, and a wire between two of them can branch, as between post nodes. <$Scr_Cs::1>
+\f2\fs22 \cf0 project compile
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> and <$Scr_Cs::1>
+\f2\fs22 \cf0 project uncompile
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> run the nodes. See {\field{\*\fldinst{HYPERLINK "library.md#the-compile-graph"}}{\fldrslt The compile graph}}.\
+{\listtext	\uc0\u8226 	}Script in a step's place - a person's own tool that stands in for a step of the compile graph. It reads the step's input on stdin, and prints the step's output on stdout. The compile graph keeps it on the step's node, and the compile takes its output in place of the step. <$Scr_Cs::1>
+\f2\fs22 \cf0 project compile
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> and <$Scr_Cs::1>
+\f2\fs22 \cf0 project uncompile
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1> run it. See {\field{\*\fldinst{HYPERLINK "library.md#the-compile-graph"}}{\fldrslt The compile graph}}.\
+{\listtext	\uc0\u8226 	}Output artifact - the JSON document that says which files a step wrote and removed, with its warnings (see {\field{\*\fldinst{HYPERLINK "https://github.com/Magicians-Trunk/scriv-tools/blob/main/docs/library.md#the-compile-rules"}}{\fldrslt The compile rules}} in scriv-tools).\
+{\listtext	\uc0\u8226 	}File layer - <$Scr_Cs::1>
+\f2\fs22 \cf0 @magicians/filesystem
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::1>, which reads and writes files on the disk, in memory and in a browser. grim-tools reads each file through it.\
+{\listtext	\uc0\u8226 	}Exit status - the number that the command line gives when it stops.<!$Scr_Ps::0>}

@@ -1,0 +1,56 @@
+From 8c07fb27adf602ae2d164b8608713eba176edbd9 Mon Sep 17 00:00:00 2001
+From: T <t@example.com>
+Date: Thu, 19 Nov 2026 00:50:18 -0500
+Subject: [PATCH] =?UTF-8?q?Rewrite=20the=20caf=C3=A9=20pages,=20and=20move?=
+ =?UTF-8?q?=20one=20across?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ Notes.scriv/gone.txt                    | 1 -
+ Notes.scriv/{moved.txt => moved-to.txt} | 0
+ "Notes.scriv/new caf\303\251.txt"       | 1 +
+ Notes.scriv/page.rtf                    | 4 ++--
+ 4 files changed, 3 insertions(+), 3 deletions(-)
+ delete mode 100644 Notes.scriv/gone.txt
+ rename Notes.scriv/{moved.txt => moved-to.txt} (100%)
+ create mode 100644 "Notes.scriv/new caf\303\251.txt"
+
+diff --git a/Notes.scriv/gone.txt b/Notes.scriv/gone.txt
+deleted file mode 100644
+index 286c5f5..0000000
+--- a/Notes.scriv/gone.txt
++++ /dev/null
+@@ -1 +0,0 @@
+-gone
+diff --git a/Notes.scriv/moved.txt b/Notes.scriv/moved-to.txt
+similarity index 100%
+rename from Notes.scriv/moved.txt
+rename to Notes.scriv/moved-to.txt
+diff --git "a/Notes.scriv/new caf\303\251.txt" "b/Notes.scriv/new caf\303\251.txt"
+new file mode 100644
+index 0000000..3e75765
+--- /dev/null
++++ "b/Notes.scriv/new caf\303\251.txt"	
+@@ -0,0 +1 @@
++new
+diff --git a/Notes.scriv/page.rtf b/Notes.scriv/page.rtf
+index c9e9e05..d96039a 100644
+--- a/Notes.scriv/page.rtf
++++ b/Notes.scriv/page.rtf
+@@ -1,4 +1,4 @@
+-one
++ONE
+ two
+ three
+ four
+@@ -7,4 +7,4 @@ six
+ seven
+ eight
+ nine
+-ten
++TEN
+-- 
+2.54.0
+

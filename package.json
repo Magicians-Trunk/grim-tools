@@ -1,0 +1,104 @@
+{
+  "name": "grim-tools",
+  "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Magicians-Trunk/grim-tools.git"
+  },
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@11.13.1",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "grim-tools": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "docs/*.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "description": "Compiles a Scrivener project by a graph, runs tools around the compile, takes Markdown in, and keeps proposals.",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./machine-tools": {
+      "types": "./dist/run/machine-tools.d.ts",
+      "default": "./dist/run/machine-tools.js"
+    },
+    "./project-commit": {
+      "types": "./dist/proposal/project-commit.d.ts",
+      "default": "./dist/proposal/project-commit.js"
+    },
+    "./project-git": {
+      "types": "./dist/git/project-git.d.ts",
+      "default": "./dist/git/project-git.js"
+    }
+  },
+  "publishConfig": {
+    "bin": {
+      "grim-tools": "./dist/cli.js"
+    },
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "./machine-tools": {
+        "types": "./dist/run/machine-tools.d.ts",
+        "default": "./dist/run/machine-tools.js"
+      },
+      "./project-commit": {
+        "types": "./dist/proposal/project-commit.d.ts",
+        "default": "./dist/proposal/project-commit.js"
+      },
+      "./project-git": {
+        "types": "./dist/git/project-git.d.ts",
+        "default": "./dist/git/project-git.js"
+      }
+    }
+  },
+  "scripts": {
+    "format": "vp fmt",
+    "docs:sync": "scriv-tools project compile GrimTools.scriv -o . --group draft --contents pages",
+    "docs:check": "scriv-tools project compile GrimTools.scriv -o . --group draft --contents pages --check",
+    "docs:reference": "typedoc",
+    "prepack": "vp run build",
+    "release": "node scripts/release.ts",
+    "slop:check": "aislop ci",
+    "knip": "knip --tsConfig tsconfig.build.json",
+    "live:check": "vp test run --config vitest.live.config.ts"
+  },
+  "dependencies": {
+    "@magicians/command-line": "^0.2.0",
+    "@magicians/filesystem": "^0.3.0",
+    "@magicians/git-repository": "^0.2.0",
+    "@noble/hashes": "^2.5.0",
+    "citty": "^0.2.2",
+    "isomorphic-git": "^1.44.19",
+    "pathe": "^2.0.3",
+    "picomatch": "^4.0.7",
+    "scriv-tools": "^0.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@magicians/config": "0.3.0",
+    "@magicians/test-utils": "0.2.0",
+    "@types/node": "24.19.1",
+    "@types/picomatch": "4.0.3",
+    "@vitest/coverage-v8": "5.1.2",
+    "aislop": "0.24.0",
+    "knip": "6.53.0",
+    "typedoc": "0.28.20",
+    "typedoc-plugin-markdown": "4.14.1",
+    "typescript": "6.0.3",
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
+  }
+}

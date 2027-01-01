@@ -1,0 +1,139 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;\f1\fswiss\fcharset0 Helvetica-Bold;\f2\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red0\green0\blue0;}
+{\*\expandedcolortbl;\cssrgb\c0\c0\c0;}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid1\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid1}{\list\listtemplateid2\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid101\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid2}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}{\listoverride\listid2\listoverridecount0\ls2}}
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\sa280\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <$ScrKeepWithNext>
+\f1\b\fs36 <$Scr_H::1><$Scr_Ps::0>grim-tools\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f0\b0\fs26 <!$Scr_H::1><!$Scr_Ps::0>grim-tools compiles a Scrivener project by a graph, runs your own tools around the compile, takes Markdown files into the project, and keeps proposals of changes to it. It is a command line tool and a TypeScript library. {\field{\*\fldinst{HYPERLINK "https://grimspec.com"}}{\fldrslt GrimSpec}}, an editor for the documentation of a repository, uses its library.\
+\pard\tx720\tx1080\tx1440\li720\sb240\sa240\pardirnatural\partightenfactor0
+
+\fs25\fsmilli12700 <$Scr_Ps::1><$Scr_Cs::2>
+\f2\fs22 grim-tools
+\f0\fs25\fsmilli12700 <!$Scr_Cs::2> is maintained by The Magicians Trunk. <$Scr_Cs::2>
+\f2\fs22 grim-tools
+\f0\fs25\fsmilli12700 <!$Scr_Cs::2> is an independent tool and is not affiliated with, endorsed by, sponsored by, or officially connected to Literature & Latte Ltd. Scrivener is a trademark/product of Literature & Latte Ltd.\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\fs26 <!$Scr_Ps::1>GrimSpec, scriv-tools and grim-tools each have their own job:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\pardirnatural\partightenfactor0
+\ls1\ilvl0
+\fs29\fsmilli14700 \cf1 {\listtext	\uc0\u8226 	}<$Scr_Ps::3>GrimSpec - the app, an editor for the documentation of a repository.\
+{\listtext	\uc0\u8226 	}scriv-tools - Scrivener's tool. It reads, edits and compiles projects in Scrivener's own format.\
+{\listtext	\uc0\u8226 	}grim-tools - the tool of the compile graph. It compiles a project by its graph, and keeps the graph and the proposals in a <$Scr_Cs::2>
+\f2\fs22 \cf0 .grimspec
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::2>.\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\fs26 \cf0 <!$Scr_Ps::3>The compile graph sets the steps of a compile and their order. grim-tools reads and changes the graph. It compiles a project in the order of its graph, and brings changes to the compiled files back.\
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\sb294\pardirnatural\partightenfactor0
+
+\fs24 <$ScrKeepWithNext>
+\f1\b\fs29\fsmilli14700 <$Scr_H::2><$Scr_Ps::5>Install
+\f0\b0\fs26 \
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f1\b\fs29\fsmilli14700 <!$Scr_H::2><!$Scr_Ps::5>
+\f0\b0\fs26 grim-tools needs Node.js 22 or newer. The examples below also use scriv-tools and <$Scr_Cs::2>
+\f2\fs22 @magicians/filesystem
+\f0\fs26 <!$Scr_Cs::2>. Install the three from npm:\
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::4>npm install grim-tools scriv-tools @magicians/filesystem\
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\sb294\pardirnatural\partightenfactor0
+
+\f0\fs24 <$ScrKeepWithNext>
+\f1\b\fs29\fsmilli14700 <!$Scr_Ps::4><$Scr_H::2><$Scr_Ps::5>Compile your first project\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f0\b0\fs26 <!$Scr_H::2><!$Scr_Ps::5>These commands make a blank project, put it in a <$Scr_Cs::2>
+\f2\fs22 .grimspec
+\f0\fs26 <!$Scr_Cs::2>, and take in a page of Markdown. Then they turn off a step of the compile graph, and compile the project:\
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::4>npx scriv-tools project new Notes\
+npx grim-tools project convert Notes.scriv\
+echo 'These are my first words.' > first.md\
+npx grim-tools item ingest Notes.grimspec path:Draft first.md\
+npx grim-tools graph bypass Notes.grimspec transformations\
+npx grim-tools project compile Notes.grimspec -o Notes.md\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f0\fs26 <!$Scr_Ps::4><$Scr_Cs::2>
+\f2\fs22 project convert
+\f0\fs26 <!$Scr_Cs::2> asks before it moves the project. <$Scr_Cs::2>
+\f2\fs22 item ingest
+\f0\fs26 <!$Scr_Cs::2> puts the ID of the new item in the name of the file, so <$Scr_Cs::2>
+\f2\fs22 first.md
+\f0\fs26 <!$Scr_Cs::2> becomes <$Scr_Cs::2>
+\f2\fs22 first [ID].md
+\f0\fs26 <!$Scr_Cs::2>. A later ingest of that file updates the same item. <$Scr_Cs::2>
+\f2\fs22 transformations
+\f0\fs26 <!$Scr_Cs::2> is the step that changes smart punctuation. <$Scr_Cs::2>
+\f2\fs22 Notes.md
+\f0\fs26 <!$Scr_Cs::2> has the text of the page. The project is <$Scr_Cs::2>
+\f2\fs22 Notes.grimspec
+\f0\fs26 <!$Scr_Cs::2>, in the current folder.\
+To see the list of commands, run <$Scr_Cs::2>
+\f2\fs22 npx grim-tools --help
+\f0\fs26 <!$Scr_Cs::2>. To see the options and examples of one command, run <$Scr_Cs::2>
+\f2\fs22 npx grim-tools <command> --help
+\f0\fs26 <!$Scr_Cs::2>.\
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\sb294\pardirnatural\partightenfactor0
+
+\fs24 <$ScrKeepWithNext>
+\f1\b\fs29\fsmilli14700 <$Scr_H::2><$Scr_Ps::5>Use the library\
+\pard\sa280\pardirnatural\partightenfactor0
+
+\f0\b0\fs26 <!$Scr_H::2><!$Scr_Ps::5>This program compiles the same project in the order of its graph, and prints its text. Save it as <$Scr_Cs::2>
+\f2\fs22 compile.mjs
+\f0\fs26 <!$Scr_Cs::2> beside <$Scr_Cs::2>
+\f2\fs22 Notes.grimspec
+\f0\fs26 <!$Scr_Cs::2>, and run <$Scr_Cs::2>
+\f2\fs22 node compile.mjs
+\f0\fs26 <!$Scr_Cs::2>:\
+\pard\tx720\tx1080\tx1440\tx1800\tx2160\li720\pardirnatural\partightenfactor0
+
+\f2\fs22 <$Scr_Ps::4>import \{ disk \} from '@magicians/filesystem/disk';\
+import \{ compileModel, readModel \} from 'scriv-tools';\
+import \{ compiledBy, inGrimSpec, projectPlace, readGrimSpecGraph \} from 'grim-tools';\
+\
+const \{ scriv, grimspec \} = await projectPlace('Notes.grimspec', disk);\
+const model = inGrimSpec(await readModel(scriv), grimspec);\
+const graph = await readGrimSpecGraph(\{ grimspec, files: \{ promises: disk \} \});\
+console.log(await compileModel(graph ? compiledBy(model, graph) : model));\
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\sb294\pardirnatural\partightenfactor0
+
+\f0\fs24 <$ScrKeepWithNext>
+\f1\b\fs29\fsmilli14700 <!$Scr_Ps::4><$Scr_H::2><$Scr_Ps::5>Limits
+\plain \f0\fs29\fsmilli14700 \cf1 <!$Scr_H::2><!$Scr_Ps::5>
+\f1\b \cf0 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\pardirnatural\partightenfactor0
+\ls2\ilvl0
+\f0\b0 \cf1 {\listtext	\uc0\u8226 	}<$Scr_Ps::3>Output - the compile writes Markdown. For another file type, add a post node that runs a tool of your own.\
+{\listtext	\uc0\u8226 	}The rest of the project - to change the binder, the styles or the compile formats, use scriv-tools.\
+{\listtext	\uc0\u8226 	}Proposals - grim-tools writes a proposal. To review one and take it in, use GrimSpec, or the library.\
+{\listtext	\uc0\u8226 	}Git - git merges and diffs a project with <$Scr_Cs::2>
+\f2\fs22 \cf0 scriv-tools
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::2>, so <$Scr_Cs::2>
+\f2\fs22 \cf0 scriv-tools
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::2> must be on your PATH.\
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\sb294\pardirnatural\partightenfactor0
+
+\fs24 \cf0 <$ScrKeepWithNext>
+\f1\b\fs29\fsmilli14700 <!$Scr_Ps::3><$Scr_H::2><$Scr_Ps::5>Documentation<!$Scr_H::2><!$Scr_Ps::5>\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\pardirnatural\partightenfactor0
+\ls2\ilvl0
+\f0\b0 \cf1 {\listtext	\uc0\u8226 	}<$Scr_Ps::3>{\field{\*\fldinst{HYPERLINK "docs/getting-started.md"}}{\fldrslt Get started}} - install grim-tools, and run it by name.\
+{\listtext	\uc0\u8226 	}{\field{\*\fldinst{HYPERLINK "docs/concepts.md"}}{\fldrslt Concepts}} - the terms of this guide.\
+{\listtext	\uc0\u8226 	}{\field{\*\fldinst{HYPERLINK "docs/tasks.md"}}{\fldrslt Tasks}} - put a project in a <$Scr_Cs::2>
+\f2\fs22 \cf0 .grimspec
+\f0\fs29\fsmilli14700 \cf1 <!$Scr_Cs::2>, compile it by its graph, take files in, change the graph, propose a change and set up git.\
+{\listtext	\uc0\u8226 	}{\field{\*\fldinst{HYPERLINK "docs/command-reference.md"}}{\fldrslt Command reference}} - each command, with its options and exit status.\
+{\listtext	\uc0\u8226 	}{\field{\*\fldinst{HYPERLINK "docs/library.md"}}{\fldrslt The library}} - the functions behind the commands.\
+{\listtext	\uc0\u8226 	}{\field{\*\fldinst{HYPERLINK "docs/development.md"}}{\fldrslt Develop grim-tools}} - check and build the package.<!$Scr_Ps::3>}
